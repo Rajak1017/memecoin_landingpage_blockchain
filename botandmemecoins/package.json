@@ -1,0 +1,25 @@
+{
+  "name": "botandmemecoins",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "deploy": "hardhat ignition deploy ./ignition/modules/DeployTokenAndAirdrop.js",
+    "deploy:params": "hardhat ignition deploy ./ignition/modules/DeployTokenAndAirdrop.js --parameters params.json",
+    "deploy:sepolia": "hardhat ignition deploy ./ignition/modules/DeployTokenAndAirdrop.js --parameters ./params.sepolia.json --network sepolia",
+    "test": "hardhat test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.26.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}

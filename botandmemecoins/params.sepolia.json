@@ -1,0 +1,13 @@
+{
+  "DeployTokenAndAirdrop": {
+    "name": "COSMIC",
+    "symbol": "COSMIC",
+    "totalSupply": "1000000000000000000000000",
+    "airdropAllocation": "200000000000000000000000",
+    "firstAmount": "20000000000000000000",
+    "firstCap": "200",
+    "merkleRoot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}
+
+
